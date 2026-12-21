@@ -5,7 +5,7 @@ I'm lpuv (Luna/Lâm), a Computer Engineering student at McGill, and I do lots of
 
 <a href="https://tryhackme.com/p/lunapuv"><img src="https://cdn-images.tryhackme.com/public-profile/lunapuv/badge-dark-8d748a20eba7.png" alt="lunapuv's TryHackMe badge" height="250"></a>
 
-![](https://komarev.com/ghpvc/?username=lpuv)
+![](https://komarev.com/ghpvc/?username=lpuv&color=blueviolet)
 
 
 **Things I've made**
